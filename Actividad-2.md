@@ -1,6 +1,6 @@
 # Actividad 2: Esquema de Marco Teórico del TT
 
-![](https://ibb.co/HBK9rvq)
+![](https://i.ibb.co/VJLkvyT/MT-Mind-Meister.png)
 
 El esquema del capítulo del Marco Teórico consta de 4 puntos importantes:
 
